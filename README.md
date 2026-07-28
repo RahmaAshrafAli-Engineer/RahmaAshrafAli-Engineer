@@ -129,16 +129,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RahmaAshrafAli-Engineer&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
----
-## 📂 Featured Projects
-
-- 📈 Employees Data Analysis
-- 🛒 Supermarkets Data Analysis
-- 🛍️ Shopping Trends Analysis
-- 🐍 Python Problem Solving Assignments
-
-
----
 
 ## 📫 Connect with Me
 
