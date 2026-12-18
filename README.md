@@ -18,9 +18,9 @@
 <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/><br/>
+<div align="center">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" width="55%"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=23&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hello%2C+Coders!+%F0%9F%91%8B;I'm+Rahma+Ashraf+Ali+Faragallah;AI+%7C+Data+Science+%7C+Machine+Learning;Turning+Data+Into+Insights." />
 
 </div>
 
